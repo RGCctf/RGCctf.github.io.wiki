@@ -1,0 +1,1 @@
+Welcome to the RGC ctf user group wiki!
